@@ -7,7 +7,7 @@ export const Todoo = () => {
     const [tasks,setTasks] = useState([]);
     const [error,setError] = useState("");
     const [editIndex, setEditIndex] = useState(null);
-    
+
 
     useEffect(() => {
         const storedTasks = JSON.parse(localStorage.getItem("tasks"));
@@ -60,7 +60,7 @@ export const Todoo = () => {
 
   return (
     <>
-     <h2>Todo Management</h2>
+     <h2>Task Management</h2>
      <p>Manage your daily tasks efficiently and stay organized</p>
 
     <form onSubmit={handleSubmit} >
