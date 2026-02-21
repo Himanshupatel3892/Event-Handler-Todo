@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298, #6a11cb);
+    min-height: 100vh;
+  }
+  
+  /* Heading */
+  h2 {
+    text-align: center;
+    color: #fff;
+    margin-top: 30px;
+    font-size: 32px;
+    letter-spacing: 1px;
+  }
+  
+  p {
+    color: #eaeaea;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 18px;
+  }
+  
+  /* Form Card */
+  form {
+    max-width: 550px;
+    margin: 25px auto;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+  }
+  
+  form:hover {
+    transform: translateY(-3px);
+  }
+  
+  /* Inputs */
+  form input {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    width: 45%;
+    background: rgba(255, 255, 255, 0.9);
+    font-size: 14px;
+  }
+  
+  /* Add Button */
+  form button {
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(0, 114, 255, 0.5);
+  }
+  
+  form button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 114, 255, 0.7);
+  }
+  
+  /* Table Container */
+  table {
+    width: 85%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  }
+  
+  /* Header */
+  table th {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 14px;
+    font-weight: 600;
+  }
+  
+  /* Rows */
+  table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #f1f1f1;
+  }
+  
+  table tr:hover {
+    background: #f8f9ff;
+  }
+  
+  /* Delete Button */
+  table button {
+    padding: 7px 14px;
+    background: linear-gradient(135deg, #ff4d4d, #ff1a1a);
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 10px;
+  }
+  
+  table button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(255,0,0,0.4);
+  }
+  
+  /* Error text */
+  h2 {
+    text-shadow: 0 0 15px rgba(255,255,255,0.3);
+  }
+  
